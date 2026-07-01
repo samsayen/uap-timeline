@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The UAP Timeline — Aliens, Encounters &amp; the Unexplained</title>
+  <meta name="description" content="An interactive timeline of humanity's encounter with aliens and UAP — from ancient sky phenomena through the saucer era, abduction research, and the modern Pentagon disclosure push.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-title">
+        <h1>The UAP Timeline</h1>
+        <p class="tagline">Aliens, encounters &amp; the unexplained — humanity's long conversation with the sky</p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+        <span class="theme-icon-light" aria-hidden="true">&#9728;</span>
+        <span class="theme-icon-dark" aria-hidden="true">&#9789;</span>
+      </button>
+    </div>
+
+    <div class="filters" id="category-filters" role="group" aria-label="Filter by category">
+      <!-- chips injected by app.js -->
+    </div>
+  </header>
+
+  <nav class="era-nav" id="era-nav" aria-label="Jump to era">
+    <!-- era links injected by app.js -->
+  </nav>
+
+  <main>
+    <section class="intro">
+      <p>
+        Are we alone? Every age has seen something in the sky and answered differently — chroniclers and
+        prophets, pilots and physicists, abductees and intelligence officers. This timeline traces the whole
+        conversation: the credible <em>and</em> the contested. Scroll through time, filter by thread, and click
+        any event to go deeper. Sightings long dismissed as folklore or fraud sit here alongside radar data,
+        government programs, and the modern UAP disclosure push — serious threads in an unfinished story.
+      </p>
+    </section>
+
+    <div id="timeline" class="timeline" aria-live="polite">
+      <!-- era bands + event cards injected by app.js -->
+    </div>
+
+    <footer class="site-footer">
+      <p>Curated from public sources, primarily <a href="https://en.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a>.
+      Contested cases are presented as lines of inquiry, with proponents and skeptical explanations noted. The story is unfinished.</p>
+    </footer>
+  </main>
+
+  <!-- Detail modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-scroll">
+        <div class="modal-header">
+          <span class="modal-date" id="modal-date"></span>
+          <h2 id="modal-title"></h2>
+          <div class="modal-tags" id="modal-tags"></div>
+          <div class="modal-figures" id="modal-figures"></div>
+        </div>
+        <div class="modal-body">
+          <p class="modal-summary" id="modal-summary"></p>
+          <h3>Why it matters</h3>
+          <p class="modal-significance" id="modal-significance"></p>
+
+          <div class="wiki-panel" id="wiki-panel">
+            <h3>From Wikipedia</h3>
+            <div class="wiki-content" id="wiki-content">
+              <p class="wiki-loading">Loading live summary&hellip;</p>
+            </div>
+          </div>
+
+          <div class="modal-connections-wrap" id="modal-connections-wrap">
+            <h3>Related events</h3>
+            <div class="modal-connections" id="modal-connections"></div>
+          </div>
+
+          <div class="modal-references-wrap" id="modal-references-wrap">
+            <h3>References &amp; further reading</h3>
+            <ul class="modal-references" id="modal-references"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/wikipedia.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
